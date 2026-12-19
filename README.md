@@ -108,8 +108,7 @@ mkcd() {
 
 ## 🔄 Updating
 ```bash
-cd ~/dotvault
-git pull
+cd ~/dotvault && git pull && SHELL_RC="$HOME/.bashrc"; [ -n "$ZSH_VERSION" ] && SHELL_RC="$HOME/.zshrc"; source "$SHELL_RC"
 ```
 
 No extra setup needed — your shell will pick up the changes on the next session (or `source` your shell config manually).
