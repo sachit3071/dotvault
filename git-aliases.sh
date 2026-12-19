@@ -9,7 +9,9 @@ alias gco='git checkout'
 alias push='git push'
 alias pull='git pull'
 alias gcob='git checkout -b'
-alias grs='git restore .'
+alias gr='git restore'
+alias gra='git restore .'
+alias gclfd='git clean -fd'
 alias gpum='git push -u origin HEAD'
 alias gss='git status --short'
 alias grv='git revert'
@@ -18,7 +20,7 @@ alias gst='git stash'
 alias gstl='git stash list'
 alias gstp='git stash pop'
 alias gstsp='git stash push --staged'
-alias gcl='git clone'
+alias gc='git clone'
 
 # =========================
 # GitHub CLI Aliases
@@ -37,4 +39,4 @@ alias vc='python -m venv .venv'
 alias vd='deactivate'
 
 
-alias op='open -a antigravity .'
+alias op='open -a zed .'
